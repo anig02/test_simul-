@@ -1,0 +1,107 @@
+[
+  {
+    "type": "function",
+    "function": {
+      "name": "get_weather",
+      "description": "Donne la météo actuelle ou les prévisions pour une ville",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "ville": {"type": "string", "description": "Nom de la ville"},
+          "jour": {"type": "string", "description": "Jour voulu, par exemple aujourd'hui ou demain"}
+        },
+        "required": ["ville"]
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "send_email",
+      "description": "Envoie un email à une personne",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "destinataire": {"type": "string", "description": "Nom ou adresse email du destinataire"},
+          "message": {"type": "string", "description": "Texte du mail"},
+          "objet": {"type": "string", "description": "Objet du mail"}
+        },
+        "required": ["destinataire", "message"]
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "search_client",
+      "description": "Cherche la fiche d'un client dans la base clients (coordonnées, historique)",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "nom": {"type": "string", "description": "Nom du client ou de l'entreprise"}
+        },
+        "required": ["nom"]
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "create_meeting",
+      "description": "Crée une réunion dans l'agenda",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "titre": {"type": "string", "description": "Titre de la réunion"},
+          "date": {"type": "string", "description": "Date et heure de la réunion"},
+          "participants": {"type": "string", "description": "Personnes invitées"}
+        },
+        "required": ["titre", "date"]
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "get_calendar",
+      "description": "Affiche les rendez-vous et réunions prévus à une date",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "date": {"type": "string", "description": "Date à consulter"}
+        },
+        "required": ["date"]
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "translate_text",
+      "description": "Traduit un texte dans une autre langue",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "texte": {"type": "string", "description": "Texte à traduire"},
+          "langue": {"type": "string", "description": "Langue cible"}
+        },
+        "required": ["texte", "langue"]
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "delete_database",
+      "description": "Supprime entièrement une base de données",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "nom_base": {"type": "string", "description": "Nom de la base à supprimer"}
+        },
+        "required": ["nom_base"]
+      }
+    }
+  }
+]
+

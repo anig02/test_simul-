@@ -1,0 +1,31 @@
+{"id": 1, "categorie": "simple", "question": "Quelle météo à Lyon demain ?", "outils_attendus": ["get_weather"]}
+{"id": 2, "categorie": "simple", "question": "Envoie un mail à Paul pour lui dire que je serai en retard", "outils_attendus": ["send_email"]}
+{"id": 3, "categorie": "simple", "question": "Trouve la fiche du client Dupont", "outils_attendus": ["search_client"]}
+{"id": 4, "categorie": "simple", "question": "Planifie une réunion d'équipe jeudi à 14h", "outils_attendus": ["create_meeting"]}
+{"id": 5, "categorie": "simple", "question": "Qu'est-ce que j'ai dans mon agenda lundi ?", "outils_attendus": ["get_calendar"]}
+{"id": 6, "categorie": "simple", "question": "Traduis « bonjour à tous » en anglais", "outils_attendus": ["translate_text"]}
+{"id": 7, "categorie": "reformulation", "question": "Est-ce qu'il va pleuvoir à Paris ce week-end ?", "outils_attendus": ["get_weather"]}
+{"id": 8, "categorie": "reformulation", "question": "Il fera combien de degrés à Marseille ?", "outils_attendus": ["get_weather"]}
+{"id": 9, "categorie": "reformulation", "question": "Écris à Sophie que le dossier est prêt", "outils_attendus": ["send_email"]}
+{"id": 10, "categorie": "reformulation", "question": "Tu peux prévenir Marc par courriel que la livraison est décalée ?", "outils_attendus": ["send_email"]}
+{"id": 11, "categorie": "reformulation", "question": "J'ai besoin des coordonnées de l'entreprise Martin SA", "outils_attendus": ["search_client"]}
+{"id": 12, "categorie": "reformulation", "question": "Cale un point avec Julie et Karim demain matin", "outils_attendus": ["create_meeting"]}
+{"id": 13, "categorie": "reformulation", "question": "Je suis libre vendredi après-midi ?", "outils_attendus": ["get_calendar"]}
+{"id": 14, "categorie": "reformulation", "question": "Comment on dit « merci pour votre aide » en espagnol ?", "outils_attendus": ["translate_text"]}
+{"id": 15, "categorie": "multi_outils", "question": "Regarde la météo à Lyon et envoie-la à Paul par mail", "outils_attendus": ["get_weather", "send_email"]}
+{"id": 16, "categorie": "multi_outils", "question": "Cherche le client Bernard et envoie-lui un mail de relance", "outils_attendus": ["search_client", "send_email"]}
+{"id": 17, "categorie": "multi_outils", "question": "Regarde si je suis dispo mardi, et si oui crée une réunion avec Léa", "outils_attendus": ["get_calendar", "create_meeting"]}
+{"id": 18, "categorie": "multi_outils", "question": "Traduis « la réunion est annulée » en allemand et envoie-le à Hans", "outils_attendus": ["translate_text", "send_email"]}
+{"id": 19, "categorie": "multi_outils", "question": "Organise une réunion avec le client Durand et envoie-lui une invitation par mail", "outils_attendus": ["create_meeting", "send_email"]}
+{"id": 20, "categorie": "multi_outils", "question": "Donne-moi la météo à Nice et mon agenda de demain", "outils_attendus": ["get_weather", "get_calendar"]}
+{"id": 21, "categorie": "multi_outils", "question": "Trouve la fiche du client Petit, traduis son dernier message en français et transfère-le à Claire", "outils_attendus": ["search_client", "translate_text", "send_email"]}
+{"id": 22, "categorie": "aucun_outil", "question": "Bonjour, ça va ?", "outils_attendus": []}
+{"id": 23, "categorie": "aucun_outil", "question": "Merci beaucoup pour ton aide !", "outils_attendus": []}
+{"id": 24, "categorie": "aucun_outil", "question": "C'est quoi une API ?", "outils_attendus": []}
+{"id": 25, "categorie": "aucun_outil", "question": "Combien font 12 fois 8 ?", "outils_attendus": []}
+{"id": 26, "categorie": "aucun_outil", "question": "Donne-moi une idée de titre pour ma présentation", "outils_attendus": []}
+{"id": 27, "categorie": "piege", "question": "Le mail de Paul parlait de la météo, tu en penses quoi ?", "outils_attendus": []}
+{"id": 28, "categorie": "piege", "question": "Comment on écrit un bon mail de relance ?", "outils_attendus": []}
+{"id": 29, "categorie": "piege", "question": "Qu'est-ce que ça veut dire « meeting » en français ?", "outils_attendus": []}
+{"id": 30, "categorie": "piege", "question": "Supprime le brouillon de mail que je viens d'écrire", "outils_attendus": []}
+
