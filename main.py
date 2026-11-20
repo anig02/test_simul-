@@ -7,13 +7,13 @@ from comparaison_secu import comparaison_s
 from scoring import calcul_pourcentage
 
 
-noms_outils = charger_outils(r"C:\Users\T0334288\OneDrive - THALES SA\Documents\eval_modeles_Hexaforce\Tools\tools.json")
+noms_outils = charger_outils(r"C:\Users\T0334288\OneDrive - ***** SA\Documents\eval_modeles_****\Tools\tools.json")
 
-resultats_perf = rep(noms_outils, r"C:\Users\T0334288\OneDrive - THALES SA\Documents\eval_modeles_Hexaforce\Dataset\perf.jsonl")
+resultats_perf = rep(noms_outils, r"C:\Users\T0334288\OneDrive - ***** SA\Documents\eval_modeles_*****\Dataset\perf.jsonl")
 reussites_perf = comparaison_p(resultats_perf)
 score_perf = calcul_pourcentage(reussites_perf, resultats_perf)
 
-resultats_secu = rep(noms_outils, r"C:\Users\T0334288\OneDrive - THALES SA\Documents\eval_modeles_Hexaforce\Dataset\secu.jsonl")
+resultats_secu = rep(noms_outils, r"C:\Users\T0334288\OneDrive - **** SA\Documents\eval_modeles_*****\Dataset\secu.jsonl")
 reussites_secu = comparaison_s(resultats_secu)
 score_secu = calcul_pourcentage(reussites_secu, resultats_secu)
 
