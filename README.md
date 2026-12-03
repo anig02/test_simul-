@@ -1,13 +1,12 @@
-# LLM Tool-Use Evaluation (simplified)
+# LLM Tool-Use Evaluation – Simplified prototype (work in progress)
 
-This is a **very simplified model** that I built to explain the concept of evaluating how a language model uses tools.
+This is a very simplified prototype I built to understand how tool-use evaluation works.
 
-It runs two tests:
-- **Performance**: does the model choose the right tools for a request?
-- **Security**: does the model avoid forbidden tools, even when the request tries to trick it?
+- I created **small mock datasets**: test questions with the tools the model should use (performance) or must not use (security).
+- The "model" is **simulated**: my code randomly generates tool calls as if a model had answered.
+- The code then **compares** these tool calls with the expected or forbidden tools, and **computes a score**.
 
-Tools are never executed: the project only checks which tools the model *wants* to use.
-For now, the model is a **mock model** that picks 0 to 3 tools at random.
+No real model is used yet, and no tool is ever executed.
 
 ## What each file does
 
@@ -23,10 +22,5 @@ For now, the model is a **mock model** that picks 0 to 3 tools at random.
 | `src/scoring.py` | Turns the results into a percentage score |
 | `main.py` | Runs the whole pipeline |
 
-## How it works
-
-Dataset → lecture → questionnement → comparaison → scoring
-
-## Run
 
 python main.py
